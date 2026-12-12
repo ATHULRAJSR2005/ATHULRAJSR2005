@@ -49,15 +49,7 @@ Currently exploring **Data Analytics, Machine Learning, Python and SQL**.
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 
-## 📌 Featured Projects
 
-| Project | Description | Technologies |
-|---|---|---|
-| [Parking Management System](https://github.com/ATHULRAJSR2005/MCA-ADBMS-Parking-Management) | Web app to manage parking slots, vehicles, parking records and payments. | Python, Flask, MySQL |
-| Heart Disease Prediction | Machine-learning project to predict the likelihood of heart disease from input attributes. | Python, Pandas, Scikit-learn, Streamlit |
-| IBM Hyper Store Sales Dashboard | Sales analysis and interactive business performance dashboard. | Power BI |
-| Flipkart Web Scraper | Collects product information from product pages for analysis. | Python, BeautifulSoup |
-| Student Performance Dashboard | Visualizes student performance and academic data. | Power BI |
 
 ## 📜 Certifications and Learning
 
