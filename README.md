@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/profile-banner.png" alt="Athul Raj - Technology and Data Analytics" width="100%">
+<img src="profile-banner.png" alt="Athul Raj - Technology and Data Analytics" width="100%">
 
 # Hi, I'm Athul Raj 👋
 
