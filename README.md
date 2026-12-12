@@ -67,18 +67,7 @@ Currently exploring **Data Analytics, Machine Learning, Python and SQL**.
 - Deloitte Data Analytics Virtual Experience (Forage)
 - IBM Python and Data Fundamentals learning
 
-## 📊 GitHub Statistics
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ATHULRAJSR2005&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ATHULRAJSR2005&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages">
-
-<img src="https://streak-stats.demolab.com?user=ATHULRAJSR2005&theme=tokyonight&hide_border=true" alt="GitHub contribution streak">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ATHULRAJSR2005&theme=tokyo-night&hide_border=true" alt="GitHub activity graph" width="100%">
-
-</div>
 
 ---
 
